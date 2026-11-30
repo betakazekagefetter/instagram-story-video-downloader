@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/pqMfxeJbpBVe2G2ox">
+  <a href="https://share.google/5v3lqYP9dHgyvqB2c">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-86198F?style=for-the-badge&logo=google&labelColor=1C1917&color=2DD4BF" alt="Open the Guide" />
   </a>
 </div>
@@ -206,7 +206,7 @@ Git commit.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/pqMfxeJbpBVe2G2ox">
+  <a href="https://share.google/5v3lqYP9dHgyvqB2c">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-86198F?style=for-the-badge&logo=google&labelColor=1C1917&color=2DD4BF" alt="Start the Guide" />
   </a>
 </div>
@@ -327,7 +327,7 @@ Yes — reproducible.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/pqMfxeJbpBVe2G2ox">
+  <a href="https://share.google/5v3lqYP9dHgyvqB2c">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-86198F?style=for-the-badge&logo=google&labelColor=1C1917&color=2DD4BF" alt="Open the Guide" />
   </a>
 </div>
